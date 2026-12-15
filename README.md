@@ -203,3 +203,5 @@ Git	git fetch vs git pull?	fetch updates remote-tracking refs (origin/main) safe
 Git	reset --soft vs reset --hard?	--soft moves HEAD keeping staged changes; --hard moves HEAD and discards staging and working directory changes.
 Docker	EXPOSE vs -p 8080:8080?	EXPOSE documents the container's listening port; -p host:container actually publishes and maps the port to the host machine.
 Docker	Why bind app to 0.0.0.0 instead of localhost?	Inside a container, 127.0.0.1 only accepts loopback traffic inside the container namespace, blocking host port-forwarding.
+
+#pcpc67022
